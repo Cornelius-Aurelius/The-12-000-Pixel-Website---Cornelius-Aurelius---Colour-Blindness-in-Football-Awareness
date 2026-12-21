@@ -990,6 +990,10 @@
       .hero .hero-actions .btn { width:auto; flex: 1 1 12rem; }
       .top { position: relative; }
     }
+      .top .support-links { justify-content: center; margin: 0 auto; padding: 0 12px; gap: 0 .8rem; border-bottom: 1px solid var(--line); }
+    .top .support-links a { min-height: 44px; text-align: center; justify-content: center; }
+    .top .support-links span { flex-basis: auto; font-size: .75rem; }
+    @media(max-width:640px) { .top .support-links span { flex-basis: 100%; text-align: center; margin: -3px 0 6px; } }
   </style>
 
 </head>
@@ -999,6 +1003,11 @@
 
   <header class="top">
     <div class="status">The 12,000 Pixel Website™ • <b>Real approved supporters only</b> • Reveal the hidden <b>12</b></div>
+      <div class="support-links">
+        <a href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000">Tip Cornelius</a>
+        <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
+        <span>Optional personal support, separate from project sponsorship.</span>
+      </div>
 
 ```
 <div class="nav">
@@ -1048,11 +1057,6 @@
         <a class="btn btn-primary" href="#upload">🆓 Claim a free logo space</a>
         <a class="btn" href="#supporters">🏆 View supporters</a>
         <a class="btn" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">Sponsorship coming soon</a>
-      </div>
-      <div class="support-links">
-        <a href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000">Tip Cornelius</a>
-        <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
-        <span>Optional personal support, separate from project sponsorship.</span>
       </div>
     </div>
   </div>
