@@ -10,7 +10,7 @@
   <meta name="description" content="The 12,000 Pixel Website by Cornelius Aurelius. Approved business logos fill a colour-blind test circle and reveal the hidden number 12." />
   <meta name="keywords" content="Cornelius Aurelius, 12000 pixel website, 12,000 Pixel Website, hidden 12, Colour Blindness in Football, free logo wall, founding supporters, sponsor wall" />
   <meta name="author" content="Cornelius Aurelius" />
-  <meta name="theme-color" content="#070201" />
+  <meta name="theme-color" content="#09192b" />
 
   <meta property="og:title" content="The 12,000 Pixel Website | Reveal the Hidden 12" />
   <meta property="og:description" content="One colour-blind test circle. One hidden number 12. Approved business logos reveal it one logo at a time." />
@@ -948,6 +948,48 @@
         min-height: 44px;
       }
     }
+  
+    /* Keep the awareness artwork intact; update the framing and reading order. */
+    :root {
+      --bg: #081321;
+      --ink: #f4f9ff;
+      --muted: #bbd3e8;
+      --cream: #e7f5ff;
+      --gold: #82d4ff;
+      --gold2: #4698fb;
+      --line: #36546d;
+    }
+    body { background: linear-gradient(180deg,#102641,#081321 58%,#050e19); }
+    .top, .status, footer { background: #09192b; }
+    .hero::after {
+      background: radial-gradient(ellipse at 20% 35%,rgba(43,118,182,.23),transparent 64%),
+                  linear-gradient(180deg,rgba(8,19,33,.25),#081321 97%);
+    }
+    .brand-mark, .navlinks a:hover, .navlinks .hot, .btn-primary,
+    .footer-domain, .skip-link { color: #051321; }
+    .btn-primary:hover { background: #bfeaff; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #82d4ff; outline-offset: 3px; }
+    .hero-eyebrow { color: #82d4ff; text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 900; margin: 0 0 .55rem; }
+    .hero-copy, .hero-actions > *, .support-links > * { min-width: 0; }
+    .hero-copy h1 { font-size: clamp(2rem,7.3vw,4.45rem); text-wrap: balance; }
+    .hero-sub { color: #daedff; }
+    .support-links { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 .9rem; margin-top: .35rem; color: #c8e1f5; font-size: .83rem; }
+    .support-links a { display: inline-flex; min-height: 44px; align-items: center; color: #9bddff; text-decoration: underline; text-underline-offset: .18em; overflow-wrap: anywhere; }
+    .support-links span { flex-basis: 100%; }
+    .hero-focus { display: grid; align-items: center; gap: clamp(16px,3vw,36px); }
+    .hero-copy { grid-row: 1; margin: 0; }
+    .hero .board-shell { width: min(100%, 35rem, max(14rem, 56svh)); }
+    @media (min-width: 901px) {
+      .hero-focus { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
+      .hero-copy { grid-column: 1; text-align: left; }
+      .hero .board-shell { grid-column: 2; grid-row: 1; width: min(100%, 38rem, 72svh); }
+      .hero-copy .hero-actions, .support-links { justify-content: flex-start; }
+      .hero-sub, .progress-wrap { margin-inline-start: 0; }
+    }
+    @media(max-width:640px) {
+      .hero .hero-actions .btn { width:auto; flex: 1 1 12rem; }
+      .top { position: relative; }
+    }
   </style>
 
 </head>
@@ -971,9 +1013,9 @@
   <nav class="navlinks" aria-label="Simple page links">
     <a href="#upload" class="hot">🆓 Free Logo</a>
     <a href="#supporters">🏆 Supporters</a>
-    <a href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">🤝 Sponsor</a>
+    <a href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">Sponsorship coming soon</a>
     <a href="https://cornelius-aurelius.github.io/colour-blindness-in-football-project/#mission">⚽ Project</a>
-    <a href="https://corneliusaurelius.com/">🌐 Cornelius</a>
+    <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
   </nav>
 </div>
 ```
@@ -989,6 +1031,7 @@
 
 ```
     <div class="hero-copy">
+      <p class="hero-eyebrow">Colour blindness in football awareness</p>
       <h1>The hidden <span class="gold">12</span></h1>
 
       <p class="hero-sub">
@@ -1004,7 +1047,12 @@
       <div class="hero-actions">
         <a class="btn btn-primary" href="#upload">🆓 Claim a free logo space</a>
         <a class="btn" href="#supporters">🏆 View supporters</a>
-        <a class="btn" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">🤝 Sponsor the project</a>
+        <a class="btn" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">Sponsorship coming soon</a>
+      </div>
+      <div class="support-links">
+        <a href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000">Tip Cornelius</a>
+        <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
+        <span>Optional personal support, separate from project sponsorship.</span>
       </div>
     </div>
   </div>
